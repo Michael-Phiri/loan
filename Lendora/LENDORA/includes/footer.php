@@ -1,0 +1,1 @@
+</div><footer class="footer">© <?= date('Y') ?> LENDORA Financial Services <span>Secure lending operations</span></footer></main></div></body></html>

@@ -1,0 +1,2 @@
+import 'package:flutter/material.dart';
+class SectionTitle extends StatelessWidget { final String title; final String? subtitle; const SectionTitle(this.title,{super.key,this.subtitle}); @override Widget build(BuildContext context)=>Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text(title,style:const TextStyle(fontSize:19,fontWeight:FontWeight.w800,color:Color(0xFF101B35))),if(subtitle!=null)Padding(padding:const EdgeInsets.only(top:4),child:Text(subtitle!,style:const TextStyle(color:Color(0xFF8490A5))))]);}
